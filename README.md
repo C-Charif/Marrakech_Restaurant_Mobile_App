@@ -27,6 +27,16 @@ This project was developed as part of an academic initiative to demonstrate prac
 
 ---
 
+
+## 🤖 Chatbot Feature
+
+The application includes an integrated chatbot designed to enhance user experience by:
+
+* Answering questions about restaurants
+* Helping users navigate the app
+* Providing quick recommendations
+* Improving interaction and accessibility
+
 ## 🏗️ Application Architecture
 
 The application follows a modular Android architecture:
